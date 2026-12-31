@@ -1,4 +1,4 @@
-# Ask Umar
+# Ask DevOps Molvi
 
 A self-hosted chat app with accounts and saved chat history. Built with Llama.
 
